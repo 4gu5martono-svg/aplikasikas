@@ -1,0 +1,6 @@
+{
+  "name": "Agus & Triya",
+  "description": "A beautiful household finance and asset tracker with live Purbalingga market price tickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
